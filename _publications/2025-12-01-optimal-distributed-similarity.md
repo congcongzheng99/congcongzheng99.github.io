@@ -7,4 +7,5 @@ date: 2025-12-01
 venue: "arXiv:2512.10465"
 authors: "Congcong Zheng, Kun Wang*, Xutao Yu, Ping Xu, Zaichen Zhang*"
 paperurl: https://arxiv.org/abs/2512.10465
+talk: accepted as a talk at AQIS 2025
 ---
