@@ -35,7 +35,7 @@ News
 ===
 <div class="news-scroll-window">
 <ul>
-  <li>[2025-08] Our work "Optimal Distributed Similarity Estimation of Quantum Channels" is accepted as a talk at AQIS 2026.</li>
+  <li>[2025-08] Our work "<a href="https://arxiv.org/abs/2512.10465">Optimal Distributed Similarity Estimation of Quantum Channels</a>" is accepted as a talk at AQIS 2026.</li>
   <li>[2026-05] Our work "<a href="https://iopscience.iop.org/article/10.1088/2058-9565/ae723b/meta">Efficient verification of stabilizer code subspaces with local measurements</a>" is published in <i>Quantum Science and Technology</i>.</li>
   <li>[2026-04] Our work "<a href="https://www.nature.com/articles/s41534-026-01247-6">Distributed quantum inner product estimation with structured random circuits</a>" is published in <i>npj Quantum Information</i>.</li>
   <li>[2025-12] Our work "<a href="https://arxiv.org/abs/2512.10465">Optimal Distributed Similarity Estimation of Quantum Channels</a>" is posted on <i>arXiv</i>.</li>
